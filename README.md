@@ -200,9 +200,8 @@ I also practiced selecting the appropriate visualization based on the analytical
 
 ---
 
-<<<<<<< HEAD
 **Status:** ✅ Completed
-=======
+
 # Repository Structure
 
 ```text
@@ -256,4 +255,3 @@ Current focus:
 For the complete day-by-day breakdown of exercises, topics, and practice:
 
 ➡️ [`LEARNING_LOG.md`](./LEARNING_LOG.md)
->>>>>>> 0b0071f (Polish README and add structured learning log)
