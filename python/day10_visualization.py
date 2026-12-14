@@ -14,8 +14,10 @@ data = {
 }
 df = pd.DataFrame(data)   
 
+"""
 # 1. Bar Chart
     # Suppose we want to compare average salary by departmment
+"""
 """
 Mental model:
 group data
@@ -23,6 +25,7 @@ group data
 calculate metric
    ↓
 plot result
+"""
 """
 avg_salary = df.groupby("department")["salary"].mean()
 print(avg_salary)
@@ -60,6 +63,7 @@ plt.show()
 
 # Exercise 1
 """
+"""
 Using the same DataFrame, create these three charts yourself:
 1. Bar chart
    - average salary by department
@@ -74,7 +78,7 @@ Using the same DataFrame, create these three charts yourself:
    - title: Experience vs Salary
 For every chart, also add meaningful: x, y label
 """
-
+"""
 avg_sal = df.groupby("department")["salary"].mean()
 
 avg_sal.plot(kind="bar")
@@ -142,6 +146,7 @@ plt.show()
 
 ## Exercise 2
 """
+"""
 Calculate average salary by department.
 Sort it from highest to lowest.
 Create a horizontal bar chart showing those averages.
@@ -154,6 +159,7 @@ Create a box plot of salary.
 Title it:
 Salary Distribution and Possible Outliers
 Look at the box plot and tell me which employee's salary you expect to appear as the outlier.
+"""
 """
 avg_sal = df.groupby("department")["salary"].mean().sort_values(ascending=False)
 
@@ -175,6 +181,7 @@ plt.show()
 
 # Day 10 Final Challenge
 """
+"""
 Using your employee dataset plus the small monthly revenue dataset above, create these 5 charts:
 1. Bar chart
    - average salary by department
@@ -193,7 +200,7 @@ Using your employee dataset plus the small monthly revenue dataset above, create
    - y = revenue
    - use marker="o"
 """
-
+"""
 avg_sal = df.groupby("department")["salary"].mean().sort_values(ascending=False)
 
 avg_sal.plot(kind="bar")
@@ -255,8 +262,10 @@ plt.xlabel("Month")
 plt.ylabel("Revenue")
 plt.tight_layout()
 plt.show()
-
+"""
 
 # IT department has the highest average salary.
 # Yes experience and salary are positively strongly related.
 # Yes there is an oulier ; which is 120000. 
+
+df.to_csv("employees_powerbi.csv", index=False)
