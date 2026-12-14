@@ -1,3 +1,19 @@
+SQL + Python Data Analytics Learning Portfolio
+
+Skills:
+SQL | PostgreSQL | Python | Pandas | NumPy | Matplotlib | Git
+
+Highlights:
+✓ Completed LeetCode SQL 50
+✓ Advanced SQL: CTEs, windows, subqueries, joins, EXISTS
+✓ Pandas cleaning, merging and EDA
+✓ Statistical outlier/correlation analysis
+✓ Data visualization
+
+
+
+
+
 # SQL + Python Data Career - 30 Day Challenge
 
 My 30-day learning journey focused on:
