@@ -4,10 +4,15 @@ Skills:
 SQL | PostgreSQL | Python | Pandas | NumPy | Matplotlib | Git
 
 Highlights:
+
 ✓ Completed LeetCode SQL 50
+
 ✓ Advanced SQL: CTEs, windows, subqueries, joins, EXISTS
+
 ✓ Pandas cleaning, merging and EDA
+
 ✓ Statistical outlier/correlation analysis
+
 ✓ Data visualization
 
 
